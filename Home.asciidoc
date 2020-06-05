@@ -2,7 +2,7 @@ Benvenuti al wiki del progetto "Pubblichiamo un sito"!
 
 In questo wiki si possono descrivere: 
 
-* gli obiettivi del progetto;
+* gli https://github.com/doc-divago/corso-open-ae/wiki/Obiettivi-del-progetto[obiettivi del progetto];
 * le regole di partecipazione;
 * le istruzioni per la pubblicazione;
 * ... e tanto altro!
