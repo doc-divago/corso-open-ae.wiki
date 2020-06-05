@@ -1,0 +1,1 @@
+Qui potremmo descrivere gli obiettivi del progetto.
