@@ -1,0 +1,1 @@
+Qui si può spiegare per filo e per segno come registrarsi per il progetto.
